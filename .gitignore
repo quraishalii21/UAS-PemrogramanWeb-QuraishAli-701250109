@@ -1,0 +1,13 @@
+# File sementara sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Folder konfigurasi editor
+.vscode/
+.idea/
+
+# File log dan temporary
+*.log
+*.tmp
+*.bak
