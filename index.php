@@ -784,6 +784,11 @@ foreach ($parkirAktif as $item) {
             </div>
         </div>
     </section>
+
+    <footer class="app-footer">
+        <span>Sistem Pengelolaan Parkir Mobil · UAS Pemrograman Web 2</span>
+        <span>Dibuat oleh <strong>Quraish Ali</strong> · NIM <strong class="tabular-nums">701250109</strong></span>
+    </footer>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

@@ -987,6 +987,25 @@ body {
     display: none !important;
 }
 
+.app-footer {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(24, 24, 27, 0.07);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    font-size: 0.78rem;
+    color: var(--ink-secondary);
+    font-weight: 500;
+}
+
+.app-footer strong {
+    color: var(--ink-primary);
+    font-weight: 700;
+}
+
 .pulse-highlight {
     animation: fieldPulse 0.9s ease;
 }
